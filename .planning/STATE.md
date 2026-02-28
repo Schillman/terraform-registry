@@ -18,16 +18,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-02-28)
 
 **Core value:** Every module is production-ready out of the box -- versioned, documented, tested, and security-scanned automatically, so consumers can pin a `ref` and trust what they get.
-**Current focus:** Phase 1: Foundation
+**Current focus:** Phase 2: Automated Releases
 
 ## Current Position
 
-Phase: 1 of 6 (Foundation)
-Plan: 3 of 3 in current phase
-Status: Complete — Plan 01-03 complete
-Last activity: 2026-02-28 - Completed plan 01-03: SKILL.md autonomy matrix gap closure (AGNT-04)
+Phase: 2 of 6 (Automated Releases)
+Plan: 1 of 2 in current phase complete; 02-02 awaiting human action
+Status: Wave 1 complete — awaiting wiki initialization before Wave 2 (Plan 02-02)
+Last activity: 2026-02-28 - Completed plan 02-01: release.yaml and pr-title.yaml created
 
-Progress: [███░░░░░░░] ~15%
+Progress: [████░░░░░░] ~20%
 
 ## Performance Metrics
 
@@ -69,12 +69,16 @@ Recent decisions affecting current work:
 - [01-03]: feat:/fix: commits are fully autonomous -- no human approval needed beyond passing workflow checks
 - [01-03]: feat!:/fix!: breaking changes require human to verify tfbreak output before merging
 - [01-03]: tfbreak named as the canonical breaking-change detection tool in SKILL.md
+- [02-01]: terraform-module-releaser@v2 triggers on pull_request (not push) — tag created on PR closed/merged event
+- [02-01]: Explicit permissions: contents: write, pull-requests: write required in release.yaml — GITHUB_TOKEN defaults to read-only
+- [02-01]: fetch-depth: 0 required in release.yaml — action uses full git history for tag detection
+- [02-01]: Module path detection confirmed safe — action scans recursively for .tf files, no depth limit
 
 ### Critical Pitfalls (Top 3)
 
 1. **`depth=1` breaks version-pinned source URLs** -- Once new commits land after a release, `depth=1` with an older pinned tag fails. Remove from ALL version-pinned examples in Phase 1 before any consumer docs are published.
 2. **BREAKING CHANGE signal lost in squash merges** -- Agents write `BREAKING CHANGE:` in body footers; squash-merge discards the body. Mandate `feat!:`/`fix!:` shorthand in SKILL.md AND validate PR titles with CI regex check.
-3. **terraform-module-releaser silent failure on two-level paths** -- May silently skip modules it cannot find, exiting green and creating nothing. Push a test `feat:` commit immediately after wiring up the action and confirm a tag is created.
+3. **terraform-module-releaser silent failure (PERMISSIONS, not paths)** -- Action exits green but creates nothing when GITHUB_TOKEN lacks write permissions. release.yaml MUST have explicit `permissions: contents: write, pull-requests: write`. Path detection is safe (confirmed via source code review).
 
 ### Pending Todos
 
@@ -93,6 +97,6 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-28
-Stopped at: Completed 01-03-PLAN.md — SKILL.md autonomy matrix gap closure (AGNT-04)
+Stopped at: Plan 02-01 complete. Plan 02-02 paused at human-action checkpoint — GitHub Wiki initialization required
 Resume file: None
-Next action: Phase 1 complete — proceed to Phase 2 (Release Automation)
+Next action: Initialize GitHub Wiki (see CHECKPOINT in plan 02-02 Task 1), then reply "done" to continue Wave 2
