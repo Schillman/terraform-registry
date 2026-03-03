@@ -113,12 +113,12 @@
 | AGNT-03 | Phase 1 | Complete |
 | AGNT-04 | Phase 1 | Complete |
 | AGNT-05 | Phase 1 | Complete |
-| REL-01 | Phase 2 | Pending |
-| REL-02 | Phase 2 | Pending |
-| REL-03 | Phase 2 | Pending |
-| REL-04 | Phase 2 | Pending |
-| REL-05 | Phase 2 | Pending |
-| REL-06 | Phase 2 | Pending |
+| REL-01 | Phase 2 | Complete |
+| REL-02 | Phase 2 | Complete |
+| REL-03 | Phase 2 | Complete |
+| REL-04 | Phase 2 | Complete |
+| REL-05 | Phase 2 | Complete |
+| REL-06 | Phase 2 | Complete |
 | DOCS-01 | Phase 3 | Pending |
 | DOCS-02 | Phase 3 | Pending |
 | DOCS-03 | Phase 3 | Pending |
@@ -130,7 +130,7 @@
 | QUAL-03 | Phase 4 | Pending |
 | QUAL-04 | Phase 4 | Pending |
 | QUAL-05 | Phase 4 | Pending |
-| QUAL-06 | Phase 2 | Pending |
+| QUAL-06 | Phase 2 | Complete |
 | TEST-01 | Phase 5 | Pending |
 | TEST-02 | Phase 5 | Pending |
 | TEST-03 | Phase 5 | Pending |
@@ -152,4 +152,4 @@
 
 ---
 *Requirements defined: 2026-02-28*
-*Last updated: 2026-02-28 after initial definition*
+*Last updated: 2026-03-03 after v1.1 milestone started*
