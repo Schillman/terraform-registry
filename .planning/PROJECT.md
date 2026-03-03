@@ -14,6 +14,17 @@ terraform-module-releaser, conventional commit enforcement, full agent operating
 
 Every module in this repo must be production-ready out of the box — versioned, documented, tested, (deployed and destroyed) and security-scanned automatically, so consumers can pin a `ref` and trust what they get.
 
+## Current Milestone: v1.1 CI Hardening
+
+**Goal:** Complete the CI/CD quality stack — auto-docs, security scanning, native testing, and maintenance automation — so every module ships production-ready with zero manual intervention.
+
+**Target features:**
+- terraform-docs auto-generation + TAGS.json release metadata
+- tfbreak breaking-change detection + branch protection + auto-merge
+- Dedicated TFLint + Trivy IaC security scanning
+- native `terraform test` framework + pre-commit hooks mirroring CI
+- Dependabot for GitHub Actions and Terraform providers
+
 ## Requirements
 
 ### Validated
@@ -96,4 +107,4 @@ changes (`feat!:`/`fix!:`) require human to verify tfbreak output before merging
 | module-path-ignore for tests/example | terraform-module-releaser detects tests/example/ as an independent module — must be excluded | ✓ Added Phase 2 — prevents extra tags on test paths |
 
 ---
-*Last updated: 2026-03-03 after v1.0 milestone*
+*Last updated: 2026-03-03 after v1.1 milestone started*

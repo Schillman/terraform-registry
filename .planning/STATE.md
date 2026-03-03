@@ -1,14 +1,14 @@
 ---
 gsd_state_version: 1.0
-milestone: v1.0
-milestone_name: milestone
-status: unknown
-last_updated: "2026-03-03T21:12:12.536Z"
+milestone: v1.1
+milestone_name: CI Hardening
+status: planning
+last_updated: "2026-03-03T00:00:00.000Z"
 progress:
-  total_phases: 2
-  completed_phases: 2
-  total_plans: 6
-  completed_plans: 6
+  total_phases: 4
+  completed_phases: 0
+  total_plans: 0
+  completed_plans: 0
 ---
 
 # Project State
@@ -18,35 +18,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-03)
 
 **Core value:** Every module is production-ready out of the box -- versioned, documented, tested, and security-scanned automatically, so consumers can pin a `ref` and trust what they get.
-**Current focus:** Planning v1.1 milestone (Phases 3-6)
+**Current focus:** Milestone v1.1 — Phases 3-6 (CI Hardening)
 
 ## Current Position
 
-Milestone: v1.0 COMPLETE — archived 2026-03-03
-Next milestone: v1.1 (not yet started — run `/gsd:new-milestone` to begin)
-Status: Ready to plan v1.1
-
-Progress: [████████████████████] v1.0 complete (6/6 plans)
-
-## Performance Metrics
-
-**Velocity:**
-- Total plans completed: 3
-- Average duration: 3 min
-- Total execution time: 0.1 hours
-
-**By Phase:**
-
-| Phase | Plans | Total | Avg/Plan |
-|-------|-------|-------|----------|
-| 01-foundation | 3 | 9 min | 3 min |
-| 02-automated-releases | 3 | ~13 min | ~4 min |
-
-**Recent Trend:**
-- Last 5 plans: 01-01 (6 min), 01-02 (2 min), 01-03 (1 min), 02-01 (5 min), 02-03 (8 min)
-- Trend: Fast (CI/docs plans)
-
-*Updated after each plan completion*
+Phase: Not started (defining requirements)
+Plan: —
+Status: Defining requirements
+Last activity: 2026-03-03 — Milestone v1.1 started
 
 ## Accumulated Context
 
@@ -60,6 +39,8 @@ Key standing decisions for v1.1 work:
 - `depth=1` forbidden on version-pinned source URLs
 - `tests/example/` must be in `module-path-ignore` for terraform-module-releaser
 - `docs:`/`chore:`/`refactor:`/`test:`/`ci:` trigger patch bump (not no-release)
+- CODEOWNERS must NOT cover `modules/` (blocks agent auto-merge)
+- terraform-docs CI commit must use `[skip ci]` (prevents infinite loop)
 
 ### Critical Pitfalls (Top 3)
 
@@ -84,6 +65,6 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-03
-Stopped at: v1.0 milestone archived — ROADMAP collapsed, REQUIREMENTS archived, git tagged v1.0
+Stopped at: v1.1 milestone initialized — ready to plan
 Resume file: None
-Next action: `/gsd:new-milestone` — start v1.1 planning cycle
+Next action: `/gsd:plan-phase 3` — start CI hardening
