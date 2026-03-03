@@ -18,14 +18,32 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-03)
 
 **Core value:** Every module is production-ready out of the box -- versioned, documented, tested, and security-scanned automatically, so consumers can pin a `ref` and trust what they get.
-**Current focus:** Milestone v1.1 — Phases 3-6 (CI Hardening)
+**Current focus:** Milestone v1.1 — Phase 3: Documentation and Governance
 
 ## Current Position
 
-Phase: Not started (defining requirements)
-Plan: —
-Status: Defining requirements
-Last activity: 2026-03-03 — Milestone v1.1 started
+Phase: 3 of 6 (Documentation and Governance) — first phase of v1.1
+Plan: 0 of ? (not yet planned)
+Status: Ready to plan
+Last activity: 2026-03-03 — v1.1 roadmap formalized (phases 3-6)
+
+Progress: [██░░░░░░░░] 33% (phases 1-2 complete, phases 3-6 pending)
+
+## Performance Metrics
+
+**Velocity:**
+- Total plans completed: 6 (v1.0)
+- Average duration: unknown
+- Total execution time: unknown
+
+**By Phase:**
+
+| Phase | Plans | Total | Avg/Plan |
+|-------|-------|-------|----------|
+| 1. Foundation | 3 | - | - |
+| 2. Automated Releases | 3 | - | - |
+
+*Updated after each plan completion*
 
 ## Accumulated Context
 
@@ -44,9 +62,9 @@ Key standing decisions for v1.1 work:
 
 ### Critical Pitfalls (Top 3)
 
-1. **`depth=1` breaks version-pinned source URLs** -- Once new commits land after a release, `depth=1` with an older pinned tag fails. Remove from ALL version-pinned examples in Phase 1 before any consumer docs are published.
-2. **BREAKING CHANGE signal lost in squash merges** -- Agents write `BREAKING CHANGE:` in body footers; squash-merge discards the body. Mandate `feat!:`/`fix!:` shorthand in SKILL.md AND validate PR titles with CI regex check.
-3. **terraform-module-releaser silent failure (PERMISSIONS, not paths)** -- Action exits green but creates nothing when GITHUB_TOKEN lacks write permissions. release.yaml MUST have explicit `permissions: contents: write, pull-requests: write`. Path detection is safe (confirmed via source code review).
+1. **`depth=1` breaks version-pinned source URLs** — Once new commits land after a release, `depth=1` with an older pinned tag fails. Remove from ALL version-pinned examples before any consumer docs are published.
+2. **BREAKING CHANGE signal lost in squash merges** — Agents write `BREAKING CHANGE:` in body footers; squash-merge discards the body. Mandate `feat!:`/`fix!:` shorthand in SKILL.md AND validate PR titles with CI regex check.
+3. **terraform-module-releaser silent failure (PERMISSIONS, not paths)** — Action exits green but creates nothing when GITHUB_TOKEN lacks write permissions. release.yaml MUST have explicit `permissions: contents: write, pull-requests: write`.
 
 ### Pending Todos
 
@@ -65,6 +83,6 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-03
-Stopped at: v1.1 milestone initialized — ready to plan
+Stopped at: v1.1 roadmap formalized — phases 3-6 defined with success criteria
 Resume file: None
-Next action: `/gsd:plan-phase 3` — start CI hardening
+Next action: `/gsd:plan-phase 3` — plan Documentation and Governance

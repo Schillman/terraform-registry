@@ -3,7 +3,7 @@
 ## Milestones
 
 - ✅ **v1.0 MVP** — Phases 1-2 (shipped 2026-03-03)
-- 📋 **v1.1** — Phases 3-6 (planned)
+- 🚧 **v1.1 CI Hardening** — Phases 3-6 (in progress)
 
 ## Phases
 
@@ -19,13 +19,18 @@ Full details: `.planning/milestones/v1.0-ROADMAP.md`
 
 </details>
 
-### 📋 v1.1 (Planned)
+### 🚧 v1.1 CI Hardening (In Progress)
 
-- [ ] **Phase 3: Documentation and Governance** - Enforce terraform-docs and establish
-  CODEOWNERS, branch protection, PR/issue templates
-- [ ] **Phase 4: Quality Gates** - Add dedicated TFLint and Trivy security scanning to CI
-- [ ] **Phase 5: Testing** - Add native terraform test framework and pre-commit hooks
-- [ ] **Phase 6: Maintenance Automation** - Configure Dependabot and scaffold Terratest stubs
+**Milestone Goal:** Complete the CI/CD quality stack — auto-docs, security scanning,
+native testing, and maintenance automation — so every module ships production-ready
+with zero manual intervention.
+
+- [ ] **Phase 3: Documentation and Governance** — Enforce terraform-docs auto-generation,
+  detect breaking changes via tfbreak, establish branch protection, PR/issue templates,
+  and auto-merge for agent PRs
+- [ ] **Phase 4: Quality Gates** — Add dedicated TFLint and Trivy security scanning to CI
+- [ ] **Phase 5: Testing** — Add native terraform test framework and pre-commit hooks mirroring CI
+- [ ] **Phase 6: Maintenance Automation** — Configure Dependabot for GitHub Actions and Terraform providers
 
 ## Phase Details
 
@@ -135,11 +140,11 @@ monitored for updates
 
 ## Progress
 
-| Phase | Plans Complete | Status | Completed |
-|-------|----------------|--------|-----------|
-| 1. Foundation | 3/3 | Complete | 2026-02-28 |
-| 2. Automated Releases | 3/3 | Complete | 2026-03-03 |
-| 3. Documentation and Governance | 0/? | Not started | - |
-| 4. Quality Gates | 0/? | Not started | - |
-| 5. Testing | 0/? | Not started | - |
-| 6. Maintenance Automation | 0/? | Not started | - |
+| Phase | Milestone | Plans Complete | Status | Completed |
+|-------|-----------|----------------|--------|-----------|
+| 1. Foundation | v1.0 | 3/3 | Complete | 2026-02-28 |
+| 2. Automated Releases | v1.0 | 3/3 | Complete | 2026-03-03 |
+| 3. Documentation and Governance | v1.1 | 0/? | Not started | - |
+| 4. Quality Gates | v1.1 | 0/? | Not started | - |
+| 5. Testing | v1.1 | 0/? | Not started | - |
+| 6. Maintenance Automation | v1.1 | 0/? | Not started | - |
