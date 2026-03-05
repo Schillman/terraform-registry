@@ -86,7 +86,11 @@ issues, with severity-appropriate gating that does not block intentional homelab
 - TFLint must be a dedicated step, not super-linter's bundled version
 - Trivy severity filter: CRITICAL,HIGH only
 
-**Plans**: TBD
+**Plans**: 2 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — TFLint workflow, .tflint.hcl config, disable super-linter bundled TFLint (QUAL-01, QUAL-02)
+- [ ] 04-02-PLAN.md — Trivy IaC scan workflow, .trivyignore suppressions (QUAL-03, QUAL-04, QUAL-05)
 
 ---
 
@@ -141,6 +145,6 @@ monitored for updates
 | 1. Foundation | 3/3 | Complete | 2026-02-28 |
 | 2. Automated Releases | 3/3 | Complete | 2026-03-03 |
 | 3. Documentation and Governance | 4/4 | Complete   | 2026-03-04 |
-| 4. Quality Gates | 0/? | Not started | - |
+| 4. Quality Gates | 0/2 | Not started | - |
 | 5. Testing | 0/? | Not started | - |
 | 6. Maintenance Automation | 0/? | Not started | - |
